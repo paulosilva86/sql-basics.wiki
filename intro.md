@@ -9,7 +9,7 @@
 
 All data stored in a relational database is of a certain data type. Some of the most common data types are:
 
-* **Integer**, a positive or negative whole number .
+* **Integer**, a positive or negative whole number.
 * **Text**, a text string.
 * **Date**, the date formatted as YYYY-MM-DD for the year, month, and day.
 * **Decimal**, a decimal value.
