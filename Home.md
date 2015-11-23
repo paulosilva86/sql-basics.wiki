@@ -8,3 +8,4 @@
 * [AND](https://github.com/paulosilva86/sql-basics/wiki/and)
 * [OR](https://github.com/paulosilva86/sql-basics/wiki/or)
 * [ORDER BY](https://github.com/paulosilva86/sql-basics/wiki/order-by)
+* [LIMIT](https://github.com/paulosilva86/sql-basics/wiki/limit)
