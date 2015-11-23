@@ -4,3 +4,4 @@
 * [SELECT](https://github.com/paulosilva86/sql-basics/wiki/select)
 * [WHERE](https://github.com/paulosilva86/sql-basics/wiki/where)
 * [LIKE](https://github.com/paulosilva86/sql-basics/wiki/like)
+* [BETWEEN](https://github.com/paulosilva86/sql-basics/wiki/between)
