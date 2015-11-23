@@ -6,3 +6,4 @@
 * [LIKE](https://github.com/paulosilva86/sql-basics/wiki/like)
 * [BETWEEN](https://github.com/paulosilva86/sql-basics/wiki/between)
 * [AND](https://github.com/paulosilva86/sql-basics/wiki/and)
+* [OR](https://github.com/paulosilva86/sql-basics/wiki/or)
