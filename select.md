@@ -1,6 +1,6 @@
 ### SELECT
 
-SELECT statements are used to fetch data from a database.
+**SELECT** statements are used to fetch data from a database.
 
 ```
 SELECT email, name
@@ -19,7 +19,7 @@ FROM accounts
 
 ### SELECT DISTINCT
 
-SELECT DISTINCT is used to return unique values in the result set. It filters out all duplicate values.
+**SELECT DISTINCT** is used to return unique values in the result set. It filters out all duplicate values.
 
 ```
 SELECT DISTINCT language
