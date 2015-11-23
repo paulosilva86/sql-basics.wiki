@@ -1,4 +1,6 @@
-### SQL Basics
+## SQL Basics
+
+### Part I - Queries
 
 * [Intro](https://github.com/paulosilva86/sql-basics/wiki/intro)
 * [SELECT](https://github.com/paulosilva86/sql-basics/wiki/select)
@@ -9,3 +11,7 @@
 * [OR](https://github.com/paulosilva86/sql-basics/wiki/or)
 * [ORDER BY](https://github.com/paulosilva86/sql-basics/wiki/order-by)
 * [LIMIT](https://github.com/paulosilva86/sql-basics/wiki/limit)
+
+### Part II - Aggregate Functions
+
+### Part III - Multiple Tables
