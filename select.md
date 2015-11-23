@@ -14,3 +14,11 @@ You can also query data from all columns in a table with SELECT *.
 ```
 SELECT * FROM accounts;
 ```
+
+### SELECT DISTINCT
+
+SELECT DISTINCT is used to return unique values in the result set. It filters out all duplicate values.
+
+```
+SELECT DISTINCT language FROM accounts;
+```
