@@ -1,8 +1,9 @@
 ## SQL Basics
 
+* [Intro](https://github.com/paulosilva86/sql-basics/wiki/intro)
+
 ### Part I - Queries
 
-* [Intro](https://github.com/paulosilva86/sql-basics/wiki/intro)
 * [SELECT](https://github.com/paulosilva86/sql-basics/wiki/select)
 * [WHERE](https://github.com/paulosilva86/sql-basics/wiki/where)
 * [LIKE](https://github.com/paulosilva86/sql-basics/wiki/like)
