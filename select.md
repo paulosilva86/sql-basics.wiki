@@ -3,7 +3,8 @@
 SELECT statements are used to fetch data from a database.
 
 ```
-SELECT email, name FROM accounts;
+SELECT email, name
+FROM accounts
 ```
 
 * **email** and **name** specify the columns to query data from. 
@@ -12,7 +13,8 @@ SELECT email, name FROM accounts;
 You can also query data from all columns in a table with SELECT *.
 
 ```
-SELECT * FROM accounts;
+SELECT *
+FROM accounts
 ```
 
 ### SELECT DISTINCT
@@ -20,5 +22,6 @@ SELECT * FROM accounts;
 SELECT DISTINCT is used to return unique values in the result set. It filters out all duplicate values.
 
 ```
-SELECT DISTINCT language FROM accounts;
+SELECT DISTINCT language
+FROM accounts
 ```
