@@ -1,6 +1,6 @@
 ### Intro
 
-**SQL**, 'Structured Query Language', is a programming language designed to manage data stored in relational databases.
+**SQL**, '**S**tructured **Q**uery **L**anguage', is a programming language designed to manage data stored in relational databases.
 
 * A **relational database** is a database that organizes information into one or more **tables**.
 * A **table** is a collection of data organised into **rows** and **columns**.
