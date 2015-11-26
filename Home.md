@@ -13,6 +13,12 @@
 * [ORDER BY](https://github.com/paulosilva86/sql-basics/wiki/order-by)
 * [LIMIT](https://github.com/paulosilva86/sql-basics/wiki/limit)
 
+**Challenges**
+
+* [The Padawan](https://github.com/paulosilva86/sql-basics/wiki/padawan-challenges)
+* [The Jedi Master](https://github.com/paulosilva86/sql-basics/wiki/jedi-master-challenges)
+* [The Sith Lord](https://github.com/paulosilva86/sql-basics/wiki/sith-lord-challenges)
+
 ### Part II - Aggregate Functions
 
 ### Part III - Multiple Tables
