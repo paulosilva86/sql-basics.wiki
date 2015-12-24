@@ -27,5 +27,6 @@
 * [MAX](https://github.com/paulosilva86/sql-basics/wiki/max)
 * [MIN](https://github.com/paulosilva86/sql-basics/wiki/min)
 * [AVG](https://github.com/paulosilva86/sql-basics/wiki/avg)
+* [ROUND](https://github.com/paulosilva86/sql-basics/wiki/round)
 
 ### Part III - Multiple Tables
