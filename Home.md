@@ -13,12 +13,6 @@
 * [ORDER BY](https://github.com/paulosilva86/sql-basics/wiki/order-by)
 * [LIMIT](https://github.com/paulosilva86/sql-basics/wiki/limit)
 
-**Challenges**
-
-* [The Padawan](https://github.com/paulosilva86/sql-basics/wiki/padawan-challenges)
-* [The Jedi Master](https://github.com/paulosilva86/sql-basics/wiki/jedi-master-challenges)
-* [The Sith Lord](https://github.com/paulosilva86/sql-basics/wiki/sith-lord-challenges)
-
 ### Part II - Aggregate Functions
 
 * [COUNT](https://github.com/paulosilva86/sql-basics/wiki/count)
@@ -30,3 +24,9 @@
 * [ROUND](https://github.com/paulosilva86/sql-basics/wiki/round)
 
 ### Part III - Multiple Tables
+
+### Challenges ###
+
+* [The Padawan](https://github.com/paulosilva86/sql-basics/wiki/padawan-challenges)
+* [The Jedi Master](https://github.com/paulosilva86/sql-basics/wiki/jedi-master-challenges)
+* [The Sith Lord](https://github.com/paulosilva86/sql-basics/wiki/sith-lord-challenges)
