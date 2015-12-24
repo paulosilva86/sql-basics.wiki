@@ -23,5 +23,6 @@
 
 * [COUNT](https://github.com/paulosilva86/sql-basics/wiki/count)
 * [GROUP BY](https://github.com/paulosilva86/sql-basics/wiki/group-by)
+* [SUM](https://github.com/paulosilva86/sql-basics/wiki/sum)
 
 ### Part III - Multiple Tables
