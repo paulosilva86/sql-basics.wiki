@@ -8,3 +8,12 @@ Query:
 
 ```
 ```
+
+**Part II**
+
+Get the number of clients grouped by country.
+
+Query:
+
+```
+```
