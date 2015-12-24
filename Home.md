@@ -25,6 +25,8 @@
 
 ### Part III - Multiple Tables
 
+Coming soon...
+
 ### Challenges ###
 
 * [The Padawan](https://github.com/paulosilva86/sql-basics/wiki/padawan-challenges)
