@@ -3,9 +3,10 @@
 **GROUP BY** is a clause in SQL that is only used with aggregate functions. It is used in collaboration with the SELECT statement to arrange identical data into groups.
 
 ```
-SELECT language, COUNT(*)
-FROM accounts
-GROUP BY language
+SELECT type, COUNT(type)
+FROM invoices
+WHERE account_id = 326
+GROUP BY type
 ```
 
-* Will return the number accounts using each language (pt, en, es).
+* Will return the number documents of account 326 grouped by type (Invoice, Credit Note, Receipt, etc.).
