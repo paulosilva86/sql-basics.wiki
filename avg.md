@@ -1,6 +1,6 @@
 ### AVG
 
-**AVG** function works by taking a column name as an argument and returns the average value for that column.
+The **AVG** function works by taking a column name as an argument and returns the average value for that column.
 
 ```
 SELECT type, AVG(total)
