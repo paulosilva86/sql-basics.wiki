@@ -22,5 +22,6 @@
 ### Part II - Aggregate Functions
 
 * [COUNT](https://github.com/paulosilva86/sql-basics/wiki/count)
+* [GROUP BY](https://github.com/paulosilva86/sql-basics/wiki/group-by)
 
 ### Part III - Multiple Tables
