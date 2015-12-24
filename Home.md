@@ -25,7 +25,7 @@
 
 ### Part III - Multiple Tables
 
-Coming soon...
+* Coming soon...
 
 ### Challenges ###
 
