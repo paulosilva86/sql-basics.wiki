@@ -25,5 +25,6 @@
 * [GROUP BY](https://github.com/paulosilva86/sql-basics/wiki/group-by)
 * [SUM](https://github.com/paulosilva86/sql-basics/wiki/sum)
 * [MAX](https://github.com/paulosilva86/sql-basics/wiki/max)
+* [MIN](https://github.com/paulosilva86/sql-basics/wiki/min)
 
 ### Part III - Multiple Tables
