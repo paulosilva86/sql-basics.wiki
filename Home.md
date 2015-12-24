@@ -21,4 +21,6 @@
 
 ### Part II - Aggregate Functions
 
+* [COUNT](https://github.com/paulosilva86/sql-basics/wiki/count)
+
 ### Part III - Multiple Tables
