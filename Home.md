@@ -23,11 +23,6 @@
 * [AVG](https://github.com/paulosilva86/sql-basics/wiki/avg)
 * [ROUND](https://github.com/paulosilva86/sql-basics/wiki/round)
 
-### Part III - Multiple Tables
-
-* [PRIMARY KEY](https://github.com/paulosilva86/sql-basics/wiki/primary-key)
-* [FOREIGN KEY](https://github.com/paulosilva86/sql-basics/wiki/foreign-key)
-
 ### Challenges ###
 
 * [The Padawan](https://github.com/paulosilva86/sql-basics/wiki/padawan-challenges)
