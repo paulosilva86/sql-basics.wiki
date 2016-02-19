@@ -25,8 +25,8 @@
 
 ### Part III - Multiple Tables
 
-* [Primary Key](https://github.com/paulosilva86/sql-basics/wiki/primary-key)
-* [Foreign Key](https://github.com/paulosilva86/sql-basics/wiki/foreign-key)
+* [PRIMARY KEY](https://github.com/paulosilva86/sql-basics/wiki/primary-key)
+* [FOREIGN KEY](https://github.com/paulosilva86/sql-basics/wiki/foreign-key)
 
 ### Challenges ###
 
